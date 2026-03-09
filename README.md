@@ -13,8 +13,8 @@
 - 🎓 北京工商大學人工智慧專業本科畢業  
   &emsp;&nbsp; I graduated with a Bachelor's degree in Artificial Intelligence from Beijing Technology and Business University.
 
-- 💬 擅長 Python 應用程式開發，現任算法工程師  
-  &emsp;&nbsp; I am skilled in Python programming and currently work as an algorithm engineer.
+- 💬 擅長 Python 應用程式開發，現任研發工程師  
+  &emsp;&nbsp; I am skilled in Python programming and currently work as an research and development engineer.
 
 - 🌐 業餘前端玩家，常用 Vue  
   &emsp;&nbsp; I am also an amateur front-end developer, my commonly used framework is Vue,
@@ -34,4 +34,4 @@
 - 🏳️‍⚧️「我們會在沒有黑暗的地方相見。」  
   &emsp;&nbsp; "We shall meet again in a place where there is no darkness."
 
-<p align="right">©2024-2025 Vincy SHI</p>
+<p align="right">©2024-2026 Vincy SHI</p>
